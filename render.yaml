@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: gitscope-api
+    runtime: python
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: FRONTEND_ORIGIN
+        value: https://YOUR-VERCEL-DOMAIN.vercel.app
+      - key: GITHUB_TOKEN
+        sync: false

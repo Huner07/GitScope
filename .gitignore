@@ -1,0 +1,16 @@
+# Environment variables
+.env
+**/.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.db
+
+# Node
+node_modules/
+dist/
+
+# OS
+.DS_Store
